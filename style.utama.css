@@ -1,0 +1,992 @@
+body {
+    margin: 0;
+    animation: fadeIn 1.5s ease-out;
+}
+.background-welcome {
+    background-color: black;
+    height: 600px;
+}
+.style-icon {
+    font-size: 30px;
+    color: #FFD700;
+    font-weight: bold;
+    font-family: 'Bebas Neue';
+    position: absolute;
+    left: 50px;
+    top: 15px;
+}
+.style-about {
+    font-size: 15px;
+    color: #ffffff;
+    font-weight: bold;
+    font-family: 'Funnel Display';
+    position: absolute;
+    left: 920px;
+    top: 15px;
+    transform: scale(100%) scale(1);
+    filter: brightness(100%);
+    transition: color 0.5s ease, transform 0.5s ease-out, filter 0.5s ease;
+}
+.line-yellow-about {
+    background-color: yellow;
+    width: 32px;
+    height: 4px;
+    border-radius: 30px;
+    position: absolute;
+    top: 35px;
+    left: 885px;
+    visibility: hidden;
+    transform: translate(0px, 0px);
+    transition: transform 0.4s ease, visibility 0.2s ease, width 0.5s ease-out;
+}
+.style-about:hover {
+    color: #FFFF00;
+    transform: scale(110%) scale(1);
+    filter: brightness(200%);
+    transition: transform 0.5s ease-out, color 0.5s ease, filter 0.5s ease;
+}
+.style-about:hover + .line-yellow-about{
+    visibility: visible;
+    transform: translate(30px);
+    transition: transform 0.5s ease, visibility 0.5s ease;
+    width: 55px;
+}
+.style-skils {
+    font-size: 15px;
+    color: #ffffff;
+    font-weight: bold;
+    font-family: 'Funnel Display';
+    position: absolute;
+    left: 1000px;
+    top: 15px;
+    transform: scale(100%) scale(1);
+    filter: brightness(100%);
+    transition: color 0.5s ease, transform 0.5s ease-out, filter 0.5s ease;
+}
+.line-yellow-skils {
+    background-color: yellow;
+    width: 32px;
+    height: 4px;
+    border-radius: 30px;
+    position: absolute;
+    top: 35px;
+    left: 965px;
+    visibility: hidden;
+    transform: translate(0px, 0px);
+    transition: transform 0.4s ease, visibility 0.2s ease, width 0.5s ease-out;
+}
+.style-skils:hover {
+    color: #FFFF00;
+    transform: scale(110%) scale(1);
+    filter: brightness(200%);
+    transition: transform 0.5s ease-out, color 0.5s ease, filter 0.5s ease;
+}
+.style-skils:hover + .line-yellow-skils{
+    visibility: visible;
+    transform: translate(34px, 0px);
+    transition: transform 0.5s ease, visibility 0.5s ease;
+    width: 40px;
+}
+.style-portofolio {
+    font-size: 15px;
+    color: #ffffff;
+    font-weight: bold;
+    font-family: 'Funnel Display';
+    position: absolute;
+    left: 1070px;
+    top: 15px;
+    transform: scale(100%) scale(1);
+    filter: brightness(100%);
+    transition: color 0.5s ease, transform 0.5s ease-out, filter 0.5s ease;
+}
+.line-yellow-portofolio {
+    background-color: yellow;
+    width: 32px;
+    height: 4px;
+    border-radius: 30px;
+    position: absolute;
+    top: 35px;
+    left: 1038px;
+    visibility: hidden;
+    transform: translate(0px, 0px);
+    transition: transform 0.4s ease, visibility 0.2s ease, width 0.5s ease-out;
+}
+.style-portofolio:hover {
+    color: #FFFF00;
+    transform: scale(110%) scale(1);
+    filter: brightness(200%);
+    transition: transform 0.5s ease-out, color 0.5s ease, filter 0.5s ease;
+}
+.style-portofolio:hover + .line-yellow-portofolio{
+    visibility: visible;
+    transform: translate(28px);
+    transition: transform 0.5s ease, visibility 0.5s ease, width 0.5s ease;
+    width: 78px;
+}
+.style-contact {
+    font-size: 15px;
+    color: #ffffff;
+    font-weight: bold;
+    font-family: 'Funnel Display';
+    position: absolute;
+    left: 1170px;
+    top: 15px;
+    transform: scale(100%) scale(1);
+    filter: brightness(100%);
+    transition: color 0.5s ease, transform 0.5s ease-out, filter 0.5s ease;
+}
+.line-yellow-contact {
+    background-color: yellow;
+    width: 32px;
+    height: 4px;
+    border-radius: 30px;
+    position: absolute;
+    top: 35px;
+    left: 1140px;
+    visibility: hidden;
+    transform: translate(0px, 0px);
+    transition: transform 0.4s ease, visibility 0.2s ease, width 0.5s ease-out;
+}
+.style-contact:hover {
+    color: #FFFF00;
+    transform: scale(110%) scale(1);
+    filter: brightness(200%);
+    transition: transform 0.5s ease-out, color 0.5s ease, filter 0.5s ease;
+}
+.style-contact:hover + .line-yellow-contact{
+    visibility: visible;
+    transform: translate(28px);
+    transition: transform 0.5s ease, visibility 0.5s ease, width 0.5s ease;
+    width: 64px;
+}
+.style-rekayasa {
+    background-color: yellow;
+    background-size: cover;
+    border-radius: 20px;
+    width: 210px;
+    height: 30px;
+    color: black;
+    font-family: 'Roboto Condensed';
+    font-size: 14px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: absolute;
+    left: 530px;
+    top: 150px;
+    font-weight: bold;
+}
+.style-muhammad {
+    font-family: 'Poppins';
+    font-size: 60px;
+    font-weight: bold;
+    color: #ffffff;
+    position: absolute;
+    top: 200px;
+    left: 360px;
+    transition: color 0.5s ease-out;
+}
+.style-muhammad:hover {
+    color: yellow;
+    transition: color 0.5s ease-out;
+}
+.style-andika {
+    font-family: 'Poppins';
+    font-size: 60px;
+    font-weight: bold;
+    color: yellow;
+    position: absolute;
+    top: 280px;
+    left: 520px;
+    transition: color 0.5s ease-out;
+}
+.style-andika:hover {
+    color: white;
+    transition: color 0.5s ease-out;
+}
+.style-slogan {
+    font-family: 'Poppins';
+    font-size: 20px;
+    color: white;
+    position: absolute;
+    top: 370px;
+    left: 405px;
+}
+.position-button-welcome {
+    display: flex;
+}
+.style-button-welcome1 {
+    background-color: yellow;
+    background-size: cover;
+    border: none;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+    font-family: 'Poppins';
+    width: 150px;
+    height: 60px;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: absolute;
+    top: 430px;
+    left: 450px;
+    transform: scale(100%) scale(1);
+    transition: transform 0.5s ease-out, background-color 0.5s ease-out, color 0.5s ease-out;
+}
+.style-button-welcome1:hover {
+    background-color: black;
+    border: 3px solid yellow;
+    background-size: cover;
+    color: yellow;
+    transform: scale(105%) scale(1);
+    transition: transform 0.6s ease-out, background-color 0.6s ease-out, border 0.6s ease-out, color 0.6s ease-out;
+}
+.style-button-welcome2 {
+    background-color: black;
+    border: 3px solid yellow;
+    background-size: cover;
+    color: yellow;
+    font-size: 12px;
+    font-weight: bold;
+    font-family: 'Poppins';
+    width: 150px;
+    height: 60px;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: absolute;
+    top: 430px;
+    left: 650px;
+    transform: scale(100%) scale(1);
+    transition: transform 0.5s ease-out, background-color 0.5s ease-out, color 0.5s ease-out;
+}
+.style-button-welcome2:hover {
+    background-color: yellow;
+    background-size: cover;
+    color: black;
+    transform: scale(105%) scale(1);
+    transition: transform 0.6s ease-out, background-color 0.6s ease-out, color 0.6s ease-out;
+}
+.background-perkenalan {
+    background-color: #ffffff;
+    height: 650px;
+}
+.style-Halo-saya {
+    font-size: 50px;
+    color: black;
+    font-family: 'Poppins';
+    position: absolute;
+    left: 100px;
+    top: 700px;
+    font-weight: bold;
+}
+.style-fathir {
+    font-size: 50px;
+    color: #FFD700;
+    font-family: 'Poppins';
+    position: absolute;
+    left: 450px;
+    top: 700px;
+    font-weight: bold;
+}
+.line-yellow-1 {
+    background-color: yellow;
+    width: 100px;
+    height: 4px;
+    border-radius: 30px;
+    position: absolute;
+    top: 770px;
+    left: 170px;
+}
+.box-border-yellow {
+    background-color: #ffffff;
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    border: 3px solid #FFD700;
+    position: absolute;
+    top: 650px;
+    left: 700px;
+}
+.box-image {
+    background-image:url(my\ img.jpg);
+    background-size: cover;
+    background-position: top center;
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    position: absolute;
+    top: 680px;
+    left: 730px;
+    transform: translate(0px, 0px);
+    transition: transform 0.5s ease;
+}
+.box-image:hover {
+    transform: translate(-27px, -27px);
+    transition: transform 0.5s ease, border 0.6s ease;
+    border: 4px #FFD700;
+}
+.text-profile {
+    font-size: 15px;
+    font-family: 'Poppins';
+    color: black;
+    text-align: justify;
+    line-height: 1.8;
+    position: absolute;
+    top: 800px;
+    left: 130px;
+}
+.background-keahlian {
+    background-color: black;
+    height: 550px;
+}
+.style-keahlian {
+    font-size: 50px;
+    color: white;
+    font-family: 'Poppins';
+    position: absolute;
+    left: 450px;
+    top: 1300px;
+    font-weight: bold;
+}
+.style-saya {
+    font-size: 50px;
+    color: #FFD700;
+    font-family: 'Poppins';
+    position: absolute;
+    left: 690px;
+    top: 1300px;
+    font-weight: bold;
+}
+.line-yellow-2 {
+    background-color: yellow;
+    width: 100px;
+    height: 4px;
+    border-radius: 30px;
+    position: absolute;
+    top: 1370px;
+    left: 580px;
+}
+.position-card-kemampuan {
+    display: flex;
+}
+.card-html-1 {
+    background-color: yellow;
+    background-size: cover;
+    border-radius: 15px;
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: 1425px;
+    left: 125px;
+    margin: 2px;
+}
+.card-html-2 {
+    background-color: #1C1C1C;
+    background-size: cover;
+    border-radius: 15px;
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: 1420px;
+    left: 120px;
+    margin: 2px;
+    transform: translate(0px, 0px);
+    transition: transform 0.5s ease, background-color 0.4s ease;
+}
+.card-html-2:hover .icon-html {
+    transform: rotate(5deg);
+    transition: transform 0.5s ease;
+}
+.card-html-2:hover {
+    transform: translate(5px, 5px);
+    background-color: yellow;
+    color: black;
+    transition: transform 0.5s ease, background-color 0.5s ease, color 0.5s ease;
+}
+.card-html-2:hover .heading-html,
+.card-html-2:hover .text-html {
+    /* Ubah warna teks menjadi putih atau warna lain yang kontras */
+    color: #1C1C1C;
+    transition: color 0.5s ease;
+}
+.icon-html {
+    background-image: url(img\ html.png);
+    background-size: cover;
+    background-position: top center;
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    transform: rotate(0deg);
+    transition: transform 0.5s ease;
+}
+.icon-html:hover {
+    transform: rotate(5deg);
+    transition: transform 0.5s ease;
+}
+.heading-html {
+    font-family: 'Poppins';
+    font-weight: bold;
+    font-size: 25px;
+    color: white;
+    position: absolute;
+    top: 100px;
+    left: 25px;
+    transition: color 0.5s ease;
+}
+.text-html {
+    font-family: 'Poppins';
+    font-size:15px ;
+    color: #D3D3D3;
+    text-align: justify;
+    position: absolute;
+    top: 140px;
+    left: 25px;
+    transition: color 0.5s ease;
+}
+.card-css-1 {
+    background-color: yellow;
+    background-size: cover;
+    border-radius: 15px;
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: 1425px;
+    left: 485px;
+    margin: 2px;
+}
+.card-css-2 {
+    background-color: #1C1C1C;
+    background-size: cover;
+    border-radius: 15px;
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: 1420px;
+    left: 480px;
+    margin: 2px;
+    transform: translate(0px, 0px);
+    transition: transform 0.5s ease, background-color 0.4s ease;
+}
+.card-css-2:hover {
+    transform: translate(5px, 5px);
+    background-color: yellow;
+    color: black;
+    transition: transform 0.5s ease, background-color 0.5s ease, color 0.5s ease;
+}
+.card-css-2:hover .heading-css,
+.card-css-2:hover .text-css {
+    /* Ubah warna teks menjadi putih atau warna lain yang kontras */
+    color: #1C1C1C;
+    transition: color 0.5s ease;
+}
+.card-css-2:hover .icon-css {
+    transform: rotate(5deg);
+    transition: transform 0.5s ease;
+}
+.icon-css {
+    background-image: url(img\ css.png);
+    background-size: cover;
+    background-position: top center;
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    transform: rotate(0deg);
+    transition: transform 0.5s ease;
+}
+.icon-css:hover {
+    transform: rotate(5deg);
+    transition: transform 0.5s ease;
+}
+.heading-css {
+    font-family: 'Poppins';
+    font-weight: bold;
+    font-size: 25px;
+    color: white;
+    position: absolute;
+    top: 100px;
+    left: 25px;
+    transition: color 0.5s ease;
+}
+.text-css {
+    font-family: 'Poppins';
+    font-size:15px ;
+    color: #D3D3D3;
+    text-align: justify;
+    position: absolute;
+    top: 140px;
+    left: 25px;
+    transition: color 0.5s ease;
+}
+.card-video-2 {
+    background-color: #1C1C1C;
+    background-size: cover;
+    border-radius: 15px;
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: 1420px;
+    left: 840px;
+    margin: 2px;
+    transform: translate(0px, 0px);
+    transition: transform 0.5s ease, background-color 0.5s ease;
+}
+.card-video-2:hover .heading-video,
+.card-video-2:hover .text-video {
+    /* Ubah warna teks menjadi putih atau warna lain yang kontras */
+    color: #1C1C1C;
+    transition: color 0.5s ease;
+}
+.card-video-2:hover {
+    transform: translate(5px, 5px);
+    background-color: yellow;
+    color: black;
+    transition: transform 0.5s ease, background-color 0.5s ease, color 0.5s ease;
+}
+.card-video-1 {
+    background-color: yellow;
+    background-size: cover;
+    border-radius: 15px;
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: 1425px;
+    left: 845px;
+    margin: 2px;
+}
+.card-video-2:hover .icon-video {
+    transform: rotate(5deg);
+    transition: transform 0.5s ease;
+}
+.icon-video {
+    background-image: url(img\ vid.png);
+    background-size: cover;
+    background-position: top center;
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    transform: rotate(0deg);
+    transition: transform 0.5s ease;
+}
+.icon-video:hover {
+    transform: rotate(5deg);
+    transition: transform 0.5s ease;
+}
+.heading-video {
+    font-family: 'Poppins';
+    font-weight: bold;
+    font-size: 25px;
+    color: white;
+    position: absolute;
+    top: 100px;
+    left: 25px;
+    transition: color 0.5s ease;
+}
+.text-video {
+    font-family: 'Poppins';
+    font-size:15px ;
+    color: #D3D3D3;
+    text-align: justify;
+    position: absolute;
+    top: 140px;
+    left: 25px;
+    transition: color 0.5s ease;
+}
+.background-portfolio {
+    background-color: white;
+    height: 850px;
+}
+.style-portfolio {
+    font-size: 48px;
+    color: black;
+    font-family: 'Poppins';
+    position: absolute;
+    left: 450px;
+    top: 1850px;
+    font-weight: bold;
+}
+.style-saya-2 {
+    font-size: 48px;
+    color: #FFD700;
+    font-family: 'Poppins';
+    position: absolute;
+    left: 665px;
+    top: 1850px;
+    font-weight: bold;
+}
+.line-yellow-3 {
+    background-color: yellow;
+    width: 100px;
+    height: 4px;
+    border-radius: 30px;
+    position: absolute;
+    top: 1910px;
+    left: 550px;
+}
+.text-portfolio-1 {
+    font-family: 'Poppins';
+    font-size:15px ;
+    color: #333333;
+    text-align: justify;
+    position: absolute;
+    top: 1940px;
+    left: 370px;
+}
+.text-portfolio-2 {
+    font-family: 'Poppins';
+    font-size:15px ;
+    color: #333333;
+    text-align: justify;
+    position: absolute;
+    top: 1965px;
+    left: 520px;
+}
+.img-convert {
+    background-image: url(img\ Convert.In.png);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: cover;
+    border-radius: 10px;
+    width: 400px;
+    height: 300px;
+    position: absolute;
+    left: 100px;
+    top: 2040px;
+    transform: scale(100%) scale(1);
+    border: none;
+    transition: transform 0.5s ease-out;
+}
+.img-convert:hover {
+    transform: scale(105%) scale(1);
+    border: 3px solid#FFD700;
+    transition: transform 0.5s ease-out, border 0.3s ease-out;
+}
+.heading-convert {
+    font-family: 'Poppins';
+    font-weight: bold;
+    font-size: 25px;
+    color: black;
+    position: absolute;
+    top: 2355px;
+    left: 100px;
+}
+.text-convert {
+    font-family: 'Poppins';
+    font-size:15px ;
+    color: #333333;
+    text-align: justify;
+    position: absolute;
+    top: 2400px;
+    left: 100px;
+}
+.button-convert {
+    background-color: #FFD700;
+    background-size: cover;
+    border-radius: 10px;
+    border: none;
+    color: black;
+    font-family: 'Poppins';
+    font-weight: bold;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 200px;
+    height: 50px;
+    position: absolute;
+    top: 2540px;
+    left: 185px;
+    transform: scale(100%) scale(1);
+    filter: brightness(100%);
+    transition: transform 0.5s ease-out, filter 0.4s ease-out, background-color 0.5s ease-out;
+}
+.button-convert:hover {
+    transform: scale(105%) scale(1);
+    background-color: #FFFF00;
+    filter: brightness(200%);
+    transition: transform 0.6s ease-out, filter 0.6s ease-out;
+}
+.button-convert:hover .img-panah-1 {
+    transform: translate(25px);
+    transition: transform 0.5s ease, filter 0.5s ease;
+    filter: brightness(200%);
+}
+.img-panah-1 {
+    width: 15px;
+    height: 15px;
+    position: absolute;
+    left: 160px;
+    transform: translate(0px);
+    transition: transform 0.5s ease, filter 0.5s ease;
+    filter: brightness(100%);
+}
+.img-siminlab {
+    background-image: url(img\ siminlab.png);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: cover;
+    border-radius: 10px;
+    width: 400px;
+    height: 300px;
+    position: absolute;
+    left: 740px;
+    top: 2040px;
+    transform: scale(100%) scale(1);
+    transition: transform 0.5s ease-out;
+}
+.img-siminlab:hover {
+    transform: scale(105%) scale(1);
+    border: 3px solid#FFD700;
+    transition: transform 0.5s ease-out, border 0.3s ease-out;
+}
+.heading-siminlab {
+    font-family: 'Poppins';
+    font-weight: bold;
+    font-size: 25px;
+    color: black;
+    position: absolute;
+    top: 2355px;
+    left: 740px;
+}
+.text-siminlab {
+    font-family: 'Poppins';
+    font-size:15px ;
+    color: #333333;
+    text-align: justify;
+    position: absolute;
+    top: 2400px;
+    left: 740px;
+}
+.button-siminlab {
+    background-color: #FFD700;
+    background-size: cover;
+    border-radius: 10px;
+    border: none;
+    color: black;
+    font-family: 'Poppins';
+    filter: brightness(100%);
+    font-weight: bold;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 200px;
+    height: 50px;
+    position: absolute;
+    top: 2540px;
+    left: 835px;
+    transform: scale(100%) scale(1);
+    transition: transform 0.5s ease-out, filter 0.5s ease-out, background-color 0.6s ease-out;
+}
+.button-siminlab:hover {
+    transform: scale(105%) scale(1);
+    background-color: #FFFF00;
+    filter: brightness(200%);
+    transition: transform 0.6s ease-out, filter 0.6s ease-out, background-color 0.6s ease-out;
+}
+.button-siminlab:hover .img-panah-2 {
+    transform: translate(25px);
+    transition: transform 0.5s ease, filter 0.5s ease;
+    filter: brightness(200%);
+}
+.img-panah-2 {
+    width: 15px;
+    height: 15px;
+    position: absolute;
+    left: 160px;
+    transform: translate(0px);
+    transition: transform 0.5s ease, filter 0.5s ease;
+    filter: brightness(100%);
+}
+.footer-black {
+    background-color: black;
+    height: 430px;
+}
+.style-mari {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    font-family: 'Poppins';
+    position: absolute;
+    top: 2700px;
+    left: 510px;
+}
+.style-kolaborasi {
+    font-size: 30px;
+    font-weight: bold;
+    color:#FFD700 ;
+    font-family: 'Poppins';
+    position: absolute;
+    top: 2700px;
+    left: 590px;
+}
+.style-text-footer {
+    font-family: 'Poppins';
+    font-size: 15px;
+    color: #D3D3D3;
+    text-align: justify;
+    position: absolute;
+    top: 2760px;
+    left: 380px;
+}
+.style-email-footer {
+    font-family: 'Poppins';
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    text-align: justify;
+    position: absolute;
+    top: 2830px;
+    left: 510px;
+}
+.background-github {
+    background-color: #FFD700;
+    border-radius: 100%;
+    background-size: cover;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    left: 550px;
+    top: 2890px;
+    filter: brightness(100%);
+    transition: filter 0.5s ease-out;
+}
+.background-github:hover {
+    filter: brightness(200%);
+    transition: filter 0.6s ease-out;
+}
+.background-github:hover .img-github {
+    transform: scale(125%) scale(1);
+    transition: transform 0.5s ease-out;
+}
+.img-github {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    transform: scale(100%) scale(1);
+    transition: transform 0.5s ease-out;
+}
+.background-instagram {
+    background-color: #FFD700;
+    border-radius: 100%;
+    background-size: cover;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    left: 650px;
+    top: 2890px;
+    filter: brightness(100%);
+    transition: filter 0.6s ease-out;
+}
+.background-instagram:hover {
+    filter: brightness(200%);
+    transition: filter 0.5s ease-out;
+}
+.background-instagram:hover .img-instagram {
+    transform: scale(125%) scale(1);
+    transition: transform 0.5s ease-out;
+}
+.img-instagram {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    transform: scale(100%) scale(1);
+    transition: transform 0.5s ease-out;
+}
+.background-whatssap {
+    background-color:#FFD700;
+    border-radius: 100%;
+    background-size: cover;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    left: 750px;
+    top: 2890px;
+    filter: brightness(100%);
+    transition: filter 0.6s ease-out;
+}
+.background-whatssap:hover {
+    filter: brightness(200%);
+    transition: filter 0.6s ease-out;
+}
+.background-whatssap:hover .img-whatssap {
+    transform: scale(125%) scale(1);
+    transition: transform 0.5s ease-out;
+}
+.img-whatssap {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    transform: scale(100%) scale(1);
+    transition: transform 0.5s ease-out;
+}
+.line-footer {
+    background-color:#D3D3D3;
+    width: 800px;
+    height: 1px;
+    position: absolute;
+    left: 290px;
+    top: 3000px;
+}
+.position-copyright {
+    display: flex;
+}
+.style-copyright-1 {
+    font-family: 'Poppins';
+    font-size: 15px;
+    color: #333333;
+    position: absolute;
+    top: 3050px;
+    left: 450px;
+}
+.style-copyright-yellow-1 {
+    font-family: 'Poppins';
+    font-size: 15px;
+    color:#FFD700;
+    position: absolute;
+    top: 3050px;
+    left: 710px;
+}
+.style-copyright-2 {
+    font-family: 'Poppins';
+    font-size: 15px;
+    color: #333333;
+    position: absolute;
+    top: 3050px;
+    left: 775px;
+}
+.style-copyright-yellow-2 {
+    font-family: 'Poppins';
+    font-size: 15px;
+    color:#FFD700;
+    position: absolute;
+    top: 3050px;
+    left: 810px;
+}
+/* Definisikan Animasi Fade-In */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /* Opsi: Geser sedikit ke atas */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
